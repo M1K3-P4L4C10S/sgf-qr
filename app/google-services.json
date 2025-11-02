@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "154034292435",
+    "project_id": "sgfqr-a98ec",
+    "storage_bucket": "sgfqr-a98ec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:154034292435:android:6e87afa748af70ec77f626",
+        "android_client_info": {
+          "package_name": "com.example.app_gestionlotefarmaceutico"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOY97tZhaXWMRXpXsqzVR8WDodZMm43Jc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,32 @@
+﻿# Gradle/Build
+.gradle/
+**/build/
+.cxx/
+.externalNativeBuild/
+
+# Android Studio
+*.iml
+.idea/
+!.idea/codeStyles
+!.idea/inspectionProfiles
+
+# Archivos locales
+local.properties
+.DS_Store
+Thumbs.db
+
+# Firmas
+*.jks
+*.keystore
+keystore.properties
+
+# Capturas / outputs
+captures/
+outputs/
+
+# Firebase (ignorar si no quieres versionarlo)
+app/google-services.json
+
+# Artefactos grandes
+*.apk
+*.aab
